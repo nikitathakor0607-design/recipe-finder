@@ -1,0 +1,155 @@
+/* src/styles/Search.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;500;600&display=swap');
+
+.search-page {
+  padding: 140px 5% 80px;
+  min-height: 100vh;
+  position: relative;
+  /* હોમ પેજ જેવી જ બેકગ્રાઉન્ડ ઈમેજ સેટ કરવા માટે */
+  background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), 
+              url('https://images.unsplash.com/photo-1503149779833-1de50ebe5f8a?q=80&w=1935&auto=format&fit=crop'); /* તમારી ઈમેજ પાથ અહીં લખો */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.search-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.search-title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  color: #fff;
+  letter-spacing: 5px;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+}
+
+.search-title span {
+  background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+/* --- Premium Glassmorphism Search Bar --- */
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 720px;
+  margin: 0 auto 45px;
+  background: rgba(255, 255, 255, 0.05); /* ખૂબ જ હળવો વ્હાઇટ ટચ */
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 100px;
+  padding: 8px 8px 8px 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.search-bar-container:focus-within {
+  border-color: #d4af37;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+  transform: translateY(-3px);
+}
+
+.luxury-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+}
+
+.luxury-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.luxury-search-btn {
+  background: linear-gradient(45deg, #bf953f, #b38728);
+  border: none;
+  padding: 14px 35px;
+  border-radius: 50px;
+  color: #000; /* બ્લેક ટેક્સ્ટ ગોલ્ડ પર વધુ સારું દેખાય છે */
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.luxury-search-btn:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* --- Cuisine Filters (Pills) --- */
+.filter-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filter-pill {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-pill:hover {
+  border-color: #d4af37;
+  color: #fff;
+  background: rgba(212, 175, 55, 0.05);
+}
+
+.filter-pill.active {
+  background: #d4af37;
+  color: #000;
+  border-color: #d4af37;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+}
+
+/* --- Results Grid --- */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .search-page { padding: 100px 5% 50px; }
+  
+  .search-bar-container {
+    flex-direction: column;
+    border-radius: 25px;
+    padding: 20px;
+    gap: 15px;
+  }
+  
+  .luxury-search-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,215 @@
+/* src/styles/Home.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;500;600&display=swap');
+
+.home-container {
+  background-color: #050505;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  /* Darkened background for better text contrast on mobile */
+  background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+              url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 80px 20px; /* Increased padding for mobile headers */
+}
+
+.hero-content {
+  z-index: 5;
+  width: 100%;
+  max-width: 800px;
+}
+
+.hero-subtitle {
+  color: #d4af37;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(0.7rem, 2vw, 0.85rem);
+  letter-spacing: 4px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.hero-main-title {
+  font-family: 'Cinzel', serif;
+  /* Fluid typography: scales between 2.5rem and 5rem based on screen size */
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.hero-main-title .block {
+  display: block;
+}
+
+/* Luxury Gold Shine Animation */
+.gold-text {
+  display: inline-block;
+  background: linear-gradient(
+    to right, 
+    #bf953f 20%, 
+    #fcf6ba 40%, 
+    #b38728 60%, 
+    #fcf6ba 80%, 
+    #bf953f 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 5s linear infinite;
+  letter-spacing: 2px;
+}
+
+@keyframes shine {
+  to { background-position: 200% center; }
+}
+
+/* Responsive Search Bar */
+.hero-search-container {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  padding: 5px 5px 5px 20px;
+  border-radius: 100px;
+  width: 100%;
+  max-width: 650px;
+  margin: 30px auto;
+  transition: 0.3s;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-search-container:focus-within {
+  border-color: #d4af37;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+}
+
+.search-icon {
+  color: #d4af37;
+  font-size: 1.2rem;
+}
+
+.hero-search-container input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  padding: 12px 10px;
+  font-size: 1rem;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-search-btn {
+  background: linear-gradient(45deg, #bf953f, #b38728);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  color: #000;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 0.8rem;
+}
+
+/* Description Visibility */
+.hero-description {
+  max-width: 600px;
+  margin: 20px auto 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(0.9rem, 3vw, 1.1rem);
+  line-height: 1.6;
+  font-weight: 300;
+  position: relative;
+  z-index: 10;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Responsive Stats */
+.hero-stats {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  z-index: 5;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  color: #d4af37;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 50px;
+  background: rgba(212, 175, 55, 0.3);
+}
+
+/* --- MOBILE SPECIFIC FIXES (Below 768px) --- */
+@media (max-width: 768px) {
+  .hero-section {
+    background-attachment: scroll; /* Fixed background causes lag on mobile browsers */
+    padding: 100px 15px;
+  }
+
+  .hero-search-container {
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .hero-search-container input {
+    text-align: center;
+    padding: 5px;
+  }
+
+  .hero-search-btn {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .stat-divider {
+    width: 60px;
+    height: 1px;
+    background: rgba(212, 175, 55, 0.3);
+  }
+}

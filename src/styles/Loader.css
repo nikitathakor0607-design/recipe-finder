@@ -1,0 +1,37 @@
+/* src/styles/Loader.css */
+.loader-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  width: 100%;
+}
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.loader-ring {
+  width: 60px;
+  height: 60px;
+  border: 3px solid rgba(212, 175, 55, 0.1);
+  border-top: 3px solid #d4af37;
+  border-radius: 50%;
+}
+
+.loader-text {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.loading-message {
+  color: #d4af37;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  font-family: 'Poppins', sans-serif;
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "1",
+    "title": "Elite Truffle Pasta",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=2070&auto=format&fit=crop",
+    "calories": 450,
+    "cuisineType": "Italian",
+    "ingredients": ["Penne Pasta", "Truffle Oil", "Parmesan Cheese", "Wild Mushrooms"]
+  },
+  {
+    "id": "2",
+    "title": "Royal Paneer Tikka",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnVAleQadxyN484U2f11NURZReFZ5K6cdMJQ&s",
+    "calories": 320,
+    "cuisineType": "Indian",
+    "ingredients": ["Malai Paneer", "Hung Curd", "Kashmiri Mirch", "Bell Peppers"]
+  },
+  {
+    "id": "3",
+    "title": "Vegetarian Sushi Rolls",
+    "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?q=80&w=2070&auto=format&fit=crop",
+    "calories": 240,
+    "cuisineType": "Japanese",
+    "ingredients": ["Sushi Rice", "Cucumber", "Avocado", "Pickled Radish"]
+  },
+  {
+    "id": "4",
+    "title": "Luxury Avocado Toast",
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=2080&auto=format&fit=crop",
+    "calories": 210,
+    "cuisineType": "French",
+    "ingredients": ["Sourdough Bread", "Avocado", "Cherry Tomatoes", "Pumpkin Seeds"]
+  },
+  {
+    "id": "5",
+    "title": "Saffron Risotto Gold",
+    "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?q=80&w=2070&auto=format&fit=crop",
+    "calories": 380,
+    "cuisineType": "Italian",
+    "ingredients": ["Arborio Rice", "Saffron Strands", "Vegetable Stock", "Vegan Butter"]
+  },
+  {
+    "id": "6",
+    "title": "Stuffed Portobello Steaks",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop",
+    "calories": 290,
+    "cuisineType": "Continental",
+    "ingredients": ["Portobello Mushroom", "Spinach", "Ricotta Cheese", "Walnuts"]
+  },
+  {
+    "id": "7",
+    "title": "Dal North-West Frontier",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=2070&auto=format&fit=crop",
+    "calories": 410,
+    "cuisineType": "Indian",
+    "ingredients": ["Black Lentils", "Tomato Puree", "White Butter", "Fresh Cream"]
+  },
+  {
+    "id": "8",
+    "title": "Gourmet Quinoa Salad",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop",
+    "calories": 180,
+    "cuisineType": "Mediterranean",
+    "ingredients": ["White Quinoa", "Pomegranate", "Feta Cheese", "Lemon Zest"]
+  },
+  {
+    "id": "9",
+    "title": "Thai Green Veg Curry",
+    "image": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?q=80&w=2070&auto=format&fit=crop",
+    "calories": 340,
+    "cuisineType": "Thai",
+    "ingredients": ["Coconut Milk", "Bamboo Shoots", "Broccoli", "Thai Basil"]
+  },
+  {
+    "id": "10",
+    "title": "Classic Veg Ratatouille",
+    "image": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?q=80&w=2070&auto=format&fit=crop",
+    "calories": 150,
+    "cuisineType": "French",
+    "ingredients": ["Eggplant", "Zucchini", "Red Bell Pepper", "Thyme"]
+  },
+  {
+    "id": "11",
+    "title": "Golden Turmeric Latte Cake",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRja9K1O_oFAefMbYhPnfeMGwpf0QLOzbgHKw&s",
+    "calories": 320,
+    "cuisineType": "Dessert",
+    "ingredients": ["Almond Flour", "Turmeric", "Honey", "Coconut Cream"]
+  },
+  {
+    "id": "12",
+    "title": "Crispy Tofu Bao Buns",
+    "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=2070&auto=format&fit=crop",
+    "calories": 270,
+    "cuisineType": "Chinese",
+    "ingredients": ["Steam Buns", "Silken Tofu", "Sriracha Mayo", "Pickled Carrots"]
+  },
+  {
+    "id": "13",
+    "title": "Baked Camembert Platter",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIBONXJKV7Kv1VBNwi33zXVQP9Uk9GDWNz-w&s",
+    "calories": 480,
+    "cuisineType": "French",
+    "ingredients": ["Camembert Cheese", "Rosemary", "Honey", "Baguette"]
+  },
+  {
+    "id": "14",
+    "title": "Spinach & Ricotta Ravioli",
+    "image": "https://images.unsplash.com/photo-1473093226795-af9932fe5856?q=80&w=2070&auto=format&fit=crop",
+    "calories": 360,
+    "cuisineType": "Italian",
+    "ingredients": ["Fresh Pasta Sheet", "Spinach", "Ricotta", "Sage Butter"]
+  },
+  {
+    "id": "15",
+    "title": "Imperial Vegetable Biryani",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx_Uft5X_9JNr5Bco9pbDqJAqDPqvo-INgxQ&s",
+    "calories": 420,
+    "cuisineType": "Indian",
+    "ingredients": ["Basmati Rice", "Rose Water", "Cashews", "Mixed Vegetables"]
+  },
+  {
+    "id": "16",
+    "title": "Artisanal Mezze Platter",
+    "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?q=80&w=2070&auto=format&fit=crop",
+    "calories": 310,
+    "cuisineType": "Mediterranean",
+    "ingredients": ["Hummus", "Olives", "Whole Wheat Pita", "Cucumber"]
+  },
+  {
+    "id": "17",
+    "title": "Lux Dark Chocolate Lava",
+    "image": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?q=80&w=2070&auto=format&fit=crop",
+    "calories": 510,
+    "cuisineType": "Dessert",
+    "ingredients": ["Belgian Chocolate", "Butter", "Cocoa Powder", "Sea Salt"]
+  },
+  {
+    "id": "18",
+    "title": "Truffle Burrata Salad",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop",
+    "calories": 280,
+    "cuisineType": "Italian",
+    "ingredients": ["Burrata Cheese", "Arugula", "Truffle Glaze", "Walnuts"]
+  },
+  {
+    "id": "19",
+    "title": "Mango Sticky Rice Elite",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCWSixKuaynMi1HcT2wg8GN_XOSIb8yePnA&s",
+    "calories": 330,
+    "cuisineType": "Thai",
+    "ingredients": ["Glutinous Rice", "Alphonso Mango", "Coconut Milk", "Sesame"]
+  },
+  {
+    "id": "20",
+    "title": "Malai Kofta Signature",
+    "image": "https://images.unsplash.com/photo-1626074353765-517a681e40be?q=80&w=2070&auto=format&fit=crop",
+    "calories": 490,
+    "cuisineType": "Indian",
+    "ingredients": ["Potato Dumplings", "Khoya", "Cashew Gravy", "Saffron"]
+  },
+  {
+    "id": "21",
+    "title": "Classic French Onion Soup",
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=2070&auto=format&fit=crop",
+    "calories": 210,
+    "cuisineType": "French",
+    "ingredients": ["Caramelized Onions", "Veg Stock", "Gruyère Cheese", "Thyme"]
+  },
+  {
+    "id": "22",
+    "title": "Berry Pistachio Cheesecake",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=2070&auto=format&fit=crop",
+    "calories": 440,
+    "cuisineType": "Dessert",
+    "ingredients": ["Cream Cheese", "Pistachio Paste", "Fresh Berries", "Oat Crust"]
+  },
+  {
+    "id": "23",
+    "title": "Mexican Street Corn Bowl",
+    "image": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=2070&auto=format&fit=crop",
+    "calories": 260,
+    "cuisineType": "Mexican",
+    "ingredients": ["Sweet Corn", "Cotija Cheese", "Lime", "Chili Powder"]
+  },
+  {
+    "id": "24",
+    "title": "Elite Asparagus Tempura",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3kdN7Xlo4Kfo5cB8WwfmTo-Mxq0QEoGAraw&s",
+    "calories": 190,
+    "cuisineType": "Japanese",
+    "ingredients": ["Green Asparagus", "Tempura Batter", "Soy Dipping Sauce"]
+  }
+]
