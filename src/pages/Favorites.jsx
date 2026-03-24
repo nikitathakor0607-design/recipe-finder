@@ -6,18 +6,26 @@ import '../styles/Favorites.css';
 const Favorites = () => {
   const [favorites, setFavorites] = useState([]);
 
-  useEffect(() => {
-    // Function to load data from LocalStorage
-    const loadFavorites = () => {
-      const data = JSON.parse(localStorage.getItem('eliteFavorites')) || [];
-      setFavorites(data);
-    };
+  // Load data from LocalStorage
+  const loadFavorites = () => {
+    // IMPORTANT: Make sure the key 'eliteFavorites' matches exactly in RecipeCard.jsx
+    const data = JSON.parse(localStorage.getItem('eliteFavorites')) || [];
+    setFavorites(data);
+  };
 
+  useEffect(() => {
     loadFavorites();
 
-    // Listener to update state if localStorage changes in another tab
+    // Listen for changes from other tabs/windows
     window.addEventListener('storage', loadFavorites);
-    return () => window.removeEventListener('storage', loadFavorites);
+    
+    // Custom event listener for same-page updates (Optional but helpful)
+    window.addEventListener('favoritesUpdated', loadFavorites);
+
+    return () => {
+      window.removeEventListener('storage', loadFavorites);
+      window.removeEventListener('favoritesUpdated', loadFavorites);
+    };
   }, []);
 
   return (
@@ -54,7 +62,8 @@ const Favorites = () => {
                   exit={{ opacity: 0, scale: 0.8 }}
                   transition={{ duration: 0.4 }}
                 >
-                  <RecipeCard recipe={recipe} />
+                  {/* Pass loadFavorites as a prop if you want to refresh the list when unliking from here */}
+                  <RecipeCard recipe={recipe} onUpdate={loadFavorites} />
                 </motion.div>
               ))}
             </motion.div>
@@ -68,7 +77,7 @@ const Favorites = () => {
               <div className="empty-glow-icon">✦</div>
               <h3>NO FAVORITES FOUND</h3>
               <p>Your culinary collection is empty. Start exploring to add masterpieces here.</p>
-              <button className="go-back-btn" onClick={() => window.history.back()}>
+              <button className="go-back-btn" onClick={() => window.location.href='/search'}>
                 Explore Recipes
               </button>
             </motion.div>
